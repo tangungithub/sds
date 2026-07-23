@@ -20,12 +20,12 @@ export function WelcomeHero() {
       >
         <TextContentTitle
           align="center"
-          title="Welcome Home"
+          title={<span style={{ fontFamily: '"Abhaya Libre", serif' }}>Welcome Home</span>}
           subtitle={<>We're happy to have&nbsp;you.</>}
         />
         <Form singleLine>
           <Input aria-label="Email address" placeholder="you@example.com" />
-          <Button onPress={() => {}} variant="neutral">
+          <Button onPress={() => {}} variant="neutral" style={{ backgroundColor: "rgb(192, 134, 134)" }}>
             Get updates
           </Button>
         </Form>
