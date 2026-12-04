@@ -1,0 +1,5 @@
+#!/bin/bash
+set -e
+
+echo "Starting Vite dev server on port 8000..."
+npm run app:dev
